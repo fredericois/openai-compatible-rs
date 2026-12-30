@@ -1,0 +1,12 @@
+[package]
+name = "openai-compatible-rs"
+version = "0.1.0"
+edition = "2024"
+description = "A blocking client for OpenAI-compatible model APIs: streaming chat completions with tool calling, model detection, and token usage"
+license = "0BSD"
+repository = "https://github.com/fredericois/openai-compatible-rs"
+
+[dependencies]
+reqwest = { version = "0.13.5", features = ["blocking", "json"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1"
